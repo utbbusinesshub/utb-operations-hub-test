@@ -1,0 +1,65 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "access": {
+      "$uid": {
+        ".read": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || auth.uid == $uid)",
+        ".write": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2')"
+      }
+    },
+    "secureOperations": {
+      "siteDirectory": {
+        ".read": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager') || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'viewer'))",
+        "$siteId": {
+          ".read": "auth != null && ((auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager') || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'viewer')) || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('assignedSites').child($siteId).val() == true))",
+          ".write": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager'))"
+        }
+      },
+      "sites": {
+        "$siteId": {
+          "profile": {
+            ".read": "auth != null && ((auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager') || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'viewer')) || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('assignedSites').child($siteId).val() == true))",
+            ".write": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager'))"
+          },
+          "guardDirectory": {
+            ".read": "auth != null && ((auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager') || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'viewer')) || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('assignedSites').child($siteId).val() == true))",
+            ".write": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager'))"
+          },
+          "roster": {
+            ".read": "auth != null && ((auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager') || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'viewer')) || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('assignedSites').child($siteId).val() == true))",
+            ".write": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager'))"
+          },
+          "attendance": {
+            ".read": "auth != null && ((auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager') || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'viewer')) || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('assignedSites').child($siteId).val() == true))",
+            ".write": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager') || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'supervisor' && root.child('access').child(auth.uid).child('assignedSites').child($siteId).val() == true))"
+          },
+          "inspections": {
+            ".read": "auth != null && ((auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager') || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'viewer')) || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('assignedSites').child($siteId).val() == true))",
+            ".write": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager') || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'supervisor' && root.child('access').child(auth.uid).child('assignedSites').child($siteId).val() == true))"
+          },
+          "incidents": {
+            ".read": "auth != null && ((auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager') || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'viewer')) || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('assignedSites').child($siteId).val() == true))",
+            ".write": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager') || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'supervisor' && root.child('access').child(auth.uid).child('assignedSites').child($siteId).val() == true))"
+          },
+          "replacementRequests": {
+            ".read": "auth != null && ((auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager') || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'viewer')) || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('assignedSites').child($siteId).val() == true))",
+            ".write": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager') || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'supervisor' && root.child('access').child(auth.uid).child('assignedSites').child($siteId).val() == true))"
+          }
+        }
+      },
+      "guards": {
+        ".read": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager'))",
+        ".write": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2' || (root.child('access').child(auth.uid).child('active').val() == true && root.child('access').child(auth.uid).child('role').val() == 'manager'))"
+      }
+    },
+    "operations": {
+      ".read": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2')",
+      ".write": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2')"
+    },
+    "sharedHub": {
+      ".read": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2')",
+      ".write": "auth != null && (auth.uid == 'zWeFwlDvKIYwh44RfyEaNfpaRZ93' || auth.uid == 'Tv9mSIREaea3PxS66D28iFa0E0e2')"
+    }
+  }
+}
